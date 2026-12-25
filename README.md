@@ -1,6 +1,6 @@
 # NoteApp — 极简本地笔记 / 極簡本地筆記 / Minimalist Local Notes / ミニマルローカルノート
 
-[下载 Windows 版](https://github.com/alanchan20121201-prog/Note-app/releases/tag/Windows)
+[下载 Windows 版](https://github.com/alanchan-io/Note-app/releases/tag/Windows)
 
 ![截图](https://github.com/user-attachments/assets/376befc0-0d83-405c-b471-33a87dbf9a20)
 
